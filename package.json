@@ -1,0 +1,21 @@
+{
+  "name": "@warmsmoke/floating-material",
+  "version": "0.1.0",
+  "description": "Warm Smoke Floating Material: shared CSS tokens and classes for Web Hub and Storefront",
+  "license": "UNLICENSED",
+  "private": true,
+  "style": "./index.css",
+  "exports": {
+    ".": {
+      "style": "./index.css",
+      "default": "./index.css"
+    },
+    "./app.css": "./app.css",
+    "./tokens.css": "./src/tokens.css"
+  },
+  "files": [
+    "index.css",
+    "app.css",
+    "src"
+  ]
+}

@@ -1,0 +1,46 @@
+/* Warm Smoke Floating Material: усі значення стилю в одному місці */
+:root {
+  /* кольори */
+  --color-text: #f5f5f5;
+  --color-bg: #1f1f1f;
+  --color-bg-nav: #2c2c2c; /* фон плаваючих панелей */
+  --color-bg-deep: #141414; /* найтемніший шар: футер, фон програми */
+  --color-accent: #737374;
+  --gray: #a3a3a3; /* другорядний текст */
+  --gray-light: #f5f5f5; /* активний текст */
+  --danger: #c42b1c;
+
+  /* плаваючі панелі */
+  --float-border: #4c4c4c;
+  --float-glow: 0 0 1rem #4c4c4c;
+  --float-radius: 1.3rem;
+
+  /* скло: напівпрозорі панелі поверх фону */
+  --glass: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
+
+  /* підсвітка елементів */
+  --hover: rgba(255, 255, 255, 0.08);
+  --hover-strong: rgba(255, 255, 255, 0.16);
+  --thumb: rgba(255, 255, 255, 0.1); /* повзунок під активним пунктом */
+  --thumb-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+
+  /* радіуси */
+  --radius-sm: 12px; /* кнопки, поля, пункти меню */
+  --radius-md: 16px; /* скло, перемикачі */
+  --radius-lg: var(--float-radius); /* плаваючі панелі */
+  --radius-pill: 999px;
+
+  /* статуси проєктів */
+  --status-released: rgba(80, 200, 120, 0.2);
+  --status-early: rgba(240, 180, 60, 0.2);
+  --status-archived: rgba(255, 126, 93, 0.2);
+
+  /* рух */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* шрифти */
+  --font: 'Ubuntu Sans Variable', 'Ubuntu Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, 'DejaVu Sans Mono', monospace;
+}

@@ -1,0 +1,6 @@
+/* Warm Smoke Floating Material: весь кіт одним імпортом.
+   Шрифт не підключається тут: кожен проєкт вантажить Ubuntu Sans по-своєму. */
+@import './src/tokens.css';
+@import './src/base.css';
+@import './src/surfaces.css';
+@import './src/controls.css';

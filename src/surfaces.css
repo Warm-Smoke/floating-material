@@ -1,0 +1,27 @@
+/* плаваюча панель: головний будівельний блок стилю */
+.floating {
+  background-color: var(--color-bg-nav);
+  border: 1px solid var(--float-border);
+  box-shadow: var(--float-glow);
+  border-radius: var(--radius-lg);
+}
+
+/* напівпрозора панель поверх фону чи банера */
+.glass {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+}
+
+/* поява елементів один за одним: --i ставить компонент (0, 1, 2…) */
+.stagger {
+  animation: fm-rise 0.45s var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 45ms);
+}
+
+@keyframes fm-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}

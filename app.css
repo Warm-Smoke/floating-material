@@ -1,0 +1,45 @@
+/* Необов'язковий шар для десктопних програм (Tauri): поводитись як програма, а не сторінка.
+   Підключати окремо: @import '@warmsmoke/floating-material/app.css'; */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--color-bg-deep);
+}
+
+/* текст не виділяється, крім полів вводу */
+body {
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: default;
+}
+
+input,
+textarea,
+.selectable {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+img {
+  -webkit-user-drag: none;
+}
+
+/* тонкий скролбар, що видно лише при наведенні */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: var(--radius-pill);
+  background-clip: padding-box;
+  background-color: transparent;
+}
+:hover::-webkit-scrollbar-thumb {
+  background-color: var(--float-border);
+}
