@@ -16,7 +16,7 @@ Plain CSS: no framework, no build step. Open `demo.html` in a browser to see eve
 ## Install
 
 ```bash
-pnpm add git+https://dev-git.warmsmoke.org/Warm-Smoke/floating-material.git#v0.1.0
+pnpm add git+https://dev-git.warmsmoke.org/Warm-Smoke/floating-material.git#v0.1.1
 ```
 
 To update, change the tag and run `pnpm install`.
@@ -99,6 +99,14 @@ Layout and page-specific things: heading sizes, alignment, content width, navbar
 
 ## Changelog
 
+### 0.1.1
+
+Open source: Mozilla Public License 2.0.
+
 ### 0.1.0
 
 First draft, taken from Storefront styles.
+
+## License
+
+[Mozilla Public License 2.0](LICENSE).
